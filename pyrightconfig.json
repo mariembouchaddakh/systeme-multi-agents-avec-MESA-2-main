@@ -1,0 +1,13 @@
+{
+    "include": ["."],
+    "extraPaths": ["."],
+    "pythonVersion": "3.13",
+    "reportMissingImports": false,
+    "reportMissingModuleSource": false,
+    "reportGeneralTypeIssues": false,
+    "reportOptionalMemberAccess": false,
+    "reportOptionalSubscript": false,
+    "reportArgumentType": false,
+    "reportIndexIssue": false,
+    "typeCheckingMode": "off"
+}

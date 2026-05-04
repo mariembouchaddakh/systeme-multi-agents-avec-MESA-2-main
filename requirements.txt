@@ -1,0 +1,5 @@
+mesa>=2.3.0
+solara>=1.30.0
+starlette<1
+matplotlib>=3.7.0
+numpy>=1.24.0
