@@ -1,9 +1,9 @@
 # Modélisation Multi-Agents et Optimisation Adaptative du Trafic Urbain
 
-## Contexte du Projet (Recherche & Application Entreprise)
+## Contexte du Projet 
 La congestion du trafic urbain représente un défi économique et écologique majeur pour les métropoles.
-- **Aspect Recherche** : Ce projet simule la dynamique macroscopique du trafic via l'émergence d'interactions microscopiques (**Agent-Based Modeling**). Il modélise des feux de signalisation dotés de systèmes de communication inter-agents (bus de messages) pour coordonner des "vagues vertes" et compare ces heuristiques avancées avec des systèmes isolés.
-- **Aspect Entreprise (Smart City & IoT)** : Plateforme décisionnelle pour les urbanistes et opérateurs d'infrastructures ("Smart Cities"). Elle permet d'estimer le ROI de l'installation de capteurs routiers en quantifiant la réduction du Temps Moyen de Traversée (TTM) et des embouteillages.
+-  Ce projet simule la dynamique macroscopique du trafic via l'émergence d'interactions microscopiques (**Agent-Based Modeling**). Il modélise des feux de signalisation dotés de systèmes de communication inter-agents (bus de messages) pour coordonner des "vagues vertes" et compare ces heuristiques avancées avec des systèmes isolés.
+- **Smart City & IoT** : Plateforme décisionnelle pour les urbanistes et opérateurs d'infrastructures ("Smart Cities"). Elle permet d'estimer le ROI de l'installation de capteurs routiers en quantifiant la réduction du Temps Moyen de Traversée (TTM) et des embouteillages.
 
 ## Architecture et Stack Technologique
 Le socle technique sépare rigoureusement la logique comportementale, le bus de communication et la visualisation interactive :
